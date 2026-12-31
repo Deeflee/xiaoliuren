@@ -1,6 +1,12 @@
 # 小六壬占測
 
-離線 React + TypeScript 單頁工具：輸入三個 00–99 整數，依簡化映射規則顯示六宮落點、逐項解讀及整體建議。占測計算完全在瀏覽器本機進行，不送出或保存輸入資料。
+公開網站：[https://deeflee.github.io/xiaoliuren/](https://deeflee.github.io/xiaoliuren/)
+
+React + TypeScript 單頁工具：輸入三個 00–99 整數，依簡化映射規則顯示六宮落點、逐項解讀及整體建議。占測輸入只在瀏覽器本機處理，不會送出或保存。
+
+## 公開網站
+
+網站由 GitHub Pages 託管，推送至 `main` 分支後會自動建置與部署。
 
 ## 開發
 
